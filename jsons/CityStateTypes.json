@@ -105,17 +105,17 @@
     },
     {
         "name": "Militaristic",
-        "friendBonusUniques": ["Provides military units every ≈[20] turns"],
-        "allyBonusUniques": ["Provides military units every ≈[17] turns"],
+        "friendBonusUniques": ["Provides [{Military} {Land}] units every ≈[20] turns"],
+        "allyBonusUniques": ["Provides [{Military} {Land}] units every ≈[17] turns"],
         "color": [255, 0, 0]
     },
     {
         "name": "Paths of the Dead",
         "friendBonusUniques": [
-		"Provides military units every ≈[20] turns",
+		"Provides [{Military} {Land}] units every ≈[20] turns",
 	],
         "allyBonusUniques": [
-		"Provides military units every ≈[20] turns",
+		"Provides [{Military} {Land}] units every ≈[20] turns",
 		"[+10]% Strength <in [Friendly Land] tiles>",
 		"Comment [Gain the ability to make the men of the Mountain pledge an oath to you before the Third Age]",
 		"Comment [When having an Oath, summon the dead with a unique world wonder when at war starting from the Third Age]",
@@ -126,11 +126,11 @@
     {
         "name": "Shelob's Lair",
         "friendBonusUniques": [
-                "Provides military units every ≈[28] turns",
+                "Provides [{Military} {Land}] units every ≈[28] turns",
                 "[+20]% Production when constructing [Melee] units [in capital]"
                         ],
         "allyBonusUniques": [
-        	"Provides military units every ≈[20] turns",
+        	"Provides [{Military} {Land}] units every ≈[20] turns",
         	"[+20]% Production when constructing [Melee] units [in all cities]",
         	"May buy [Mirkwood Spider] units with [Gold] [in all cities] <if [Evil] is constructed>"
                         ],
@@ -143,7 +143,7 @@
 		"Cities are razed [3] times as fast"
 	],
         "allyBonusUniques": [
-		"Provides military units every ≈[20] turns",
+		"Provides [{Military} {Land}] units every ≈[20] turns",
 		"[8] units cost no maintenance",
 		"Cities are razed [3] times as fast",
         	"May buy [Dunlending] units with [Gold] [in all cities] <if [Evil] is constructed>"
