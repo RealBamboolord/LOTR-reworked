@@ -552,7 +552,7 @@
 	{
 		"name": "Galley",
 		"unitType": "Melee Water",
-		"uniqueTo": "Barbarian",
+		"uniqueTo": "Barbarians",
 		"movement": 3,
 		"strength": 8,
 		"cost": 40,
